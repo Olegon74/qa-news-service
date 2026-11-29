@@ -40,7 +40,11 @@ public class NewsController {
             @ApiResponse(responseCode = "201", description = "News created"),
             @ApiResponse(responseCode = "400", description = "Validation error"),
             @ApiResponse(responseCode = "401", description = "Unauthorized"),
-            @ApiResponse(responseCode = "403", description = "Forbidden")
+            @ApiResponse(responseCode = "403", description = "Forbidden"),
+            @ApiResponse(responseCode = "422", description = "Image failed file validation"),
+            @ApiResponse(responseCode = "502", description = "File validation service failed"),
+            @ApiResponse(responseCode = "503", description = "File validation service unavailable"),
+            @ApiResponse(responseCode = "504", description = "File validation timed out")
     })
     public ResponseEntity<NewsResponse> createNews(@Valid @RequestBody CreateNewsRequest request) {
         return ResponseEntity.status(HttpStatus.CREATED).body(newsService.createNews(request));

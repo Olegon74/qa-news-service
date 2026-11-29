@@ -15,6 +15,7 @@ public class NewsMapper {
                 .previewText(request.getPreviewText())
                 .fullText(request.getFullText())
                 .author(request.getAuthor())
+                .imageId(request.getImageId())
                 .status(NewsStatus.DRAFT)
                 .build();
     }
@@ -26,6 +27,7 @@ public class NewsMapper {
                 .previewText(news.getPreviewText())
                 .fullText(news.getFullText())
                 .author(news.getAuthor())
+                .imageId(news.getImageId())
                 .status(news.getStatus())
                 .createdAt(news.getCreatedAt())
                 .updatedAt(news.getUpdatedAt())
