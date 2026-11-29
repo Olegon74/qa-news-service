@@ -53,6 +53,9 @@ public class News {
     @Column(nullable = false, length = 100)
     private String author;
 
+    @Column(name = "image_id", columnDefinition = "text")
+    private String imageId;
+
     @NotNull
     @Enumerated(EnumType.STRING)
     @Column(nullable = false, length = 50)

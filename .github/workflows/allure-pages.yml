@@ -11,7 +11,7 @@ on:
         required: true
         type: choice
         default: all
-        options: [all, api, ui, kafka]
+        options: [all, api, ui, kafka, wiremock]
 
 jobs:
   api-tests:
@@ -199,9 +199,42 @@ jobs:
             backend/target/failsafe-reports/
           if-no-files-found: warn
 
+  wiremock-tests:
+    if: ${{ github.event_name != 'workflow_dispatch' || inputs.suite == 'all' || inputs.suite == 'wiremock' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prepare artifact directory
+        if: always()
+        run: mkdir -p backend/target/ci-artifacts && echo wiremock > backend/target/ci-artifacts/suite.txt
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: maven
+          cache-dependency-path: backend/pom.xml
+      - name: Run WireMock and PostgreSQL integration tests
+        run: mvn -B -f backend/pom.xml -Pwiremock-tests verify
+      - name: WireMock test summary
+        if: always()
+        run: python3 backend/scripts/allure_ci.py job-summary wiremock backend/target/failsafe-reports
+      - name: Upload WireMock results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: allure-results-wiremock
+          path: |
+            backend/target/ci-artifacts/
+            backend/target/allure-results/
+            backend/target/failsafe-reports/
+          if-no-files-found: warn
+
   allure-report:
     if: ${{ always() && github.event_name != 'pull_request' && github.ref == 'refs/heads/main' }}
-    needs: [api-tests, ui-tests, kafka-tests]
+    needs: [api-tests, ui-tests, kafka-tests, wiremock-tests]
     runs-on: ubuntu-latest
     timeout-minutes: 20
     concurrency:
@@ -238,7 +271,7 @@ jobs:
       - name: Download available suite artifacts
         uses: actions/download-artifact@v4
         with:
-          pattern: suite-*
+          pattern: '{suite-*,allure-results-wiremock}'
           path: ${{ runner.temp }}/allure-run-results
           merge-multiple: false
       - name: Restore published reports and separate history
@@ -297,4 +330,5 @@ jobs:
           python3 backend/scripts/allure_ci.py report-summary "$SITE" \
             '${{ steps.deploy.outputs.page_url }}' \
             '${{ needs.api-tests.result }}' '${{ needs.ui-tests.result }}' \
-            '${{ needs.kafka-tests.result }}' '${{ steps.site.outputs.suites }}'
+            '${{ needs.kafka-tests.result }}' '${{ needs.wiremock-tests.result }}' \
+            '${{ steps.site.outputs.suites }}'

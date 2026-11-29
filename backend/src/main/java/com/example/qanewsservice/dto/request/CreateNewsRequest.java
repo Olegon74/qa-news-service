@@ -24,4 +24,6 @@ public class CreateNewsRequest {
     @NotBlank
     @Size(max = 100)
     private String author;
+
+    private String imageId;
 }

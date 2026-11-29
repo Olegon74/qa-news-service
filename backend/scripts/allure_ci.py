@@ -9,8 +9,13 @@ import subprocess
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
-SUITES = ("api", "ui", "kafka")
-TITLES = {"api": "API", "ui": "UI", "kafka": "Kafka"}
+TITLES = {"api": "API", "ui": "UI", "kafka": "Kafka", "wiremock": "WireMock"}
+SUITES = tuple(TITLES)
+
+
+def artifact_dir(run_results: Path, suite: str) -> Path:
+    name = "allure-results-wiremock" if suite == "wiremock" else f"suite-{suite}"
+    return run_results / name
 
 
 def test_counts(report_dir: Path) -> tuple[int, int, int, int]:
@@ -42,11 +47,11 @@ def job_summary(suite: str, report_dir: Path) -> None:
 def write_landing(site: Path) -> None:
     entries = []
     for suite in SUITES:
-        title = TITLES[suite]
+        title = f"{TITLES[suite]} Report"
         if (site / suite / "index.html").is_file():
-            entries.append(f'<li><a href="{suite}/">{html.escape(title)} tests</a></li>')
+            entries.append(f'<li><a href="{suite}/">{html.escape(title)}</a></li>')
         else:
-            entries.append(f"<li>{html.escape(title)} tests — отчет пока не создан</li>")
+            entries.append(f"<li>{html.escape(title)} — отчет пока не создан</li>")
     page = """<!doctype html>
 <html lang="ru">
 <head>
@@ -60,7 +65,7 @@ def write_landing(site: Path) -> None:
 </head>
 <body>
   <h1>QA News Service — Allure Reports</h1>
-  <p>Отчеты API, UI и Kafka обновляются независимо после запуска соответствующих тестов.</p>
+  <p>Отчеты API, UI, Kafka и WireMock обновляются независимо после запуска соответствующих тестов.</p>
   <ul>
 """ + "\n".join(f"    {entry}" for entry in entries) + """
   </ul>
@@ -74,7 +79,7 @@ def build_site(run_results: Path, site: Path) -> None:
     site.mkdir(parents=True, exist_ok=True)
     updated = []
     for suite in SUITES:
-        results = run_results / f"suite-{suite}" / "allure-results"
+        results = artifact_dir(run_results, suite) / "allure-results"
         if not results.is_dir() or not any(results.glob("*-result.json")):
             continue
         previous_history = site / suite / "history"
@@ -97,8 +102,8 @@ def build_site(run_results: Path, site: Path) -> None:
 def report_summary(site: Path, page_url: str, job_results: dict[str, str], updated: str) -> None:
     lines = ["### Allure Report", "", "| Suite | Test job | Maven tests | Report |", "| --- | --- | --- | --- |"]
     for suite in SUITES:
-        report_dir = "failsafe-reports" if suite == "kafka" else "surefire-reports"
-        tests, failures, errors, skipped = test_counts(Path(os.environ["RUN_RESULTS"]) / f"suite-{suite}" / report_dir)
+        report_dir = "failsafe-reports" if suite in ("kafka", "wiremock") else "surefire-reports"
+        tests, failures, errors, skipped = test_counts(artifact_dir(Path(os.environ["RUN_RESULTS"]), suite) / report_dir)
         counts = f"{tests} tests, {failures} failed, {errors} errors, {skipped} skipped" if tests else "No XML reports"
         report_exists = (site / suite / "index.html").is_file()
         link = f"[Open {TITLES[suite]}]({page_url.rstrip('/')}/{suite}/)" if page_url and report_exists else "Not published"
@@ -120,9 +125,7 @@ def main() -> None:
     report = subparsers.add_parser("report-summary")
     report.add_argument("site", type=Path)
     report.add_argument("page_url")
-    report.add_argument("api_result")
-    report.add_argument("ui_result")
-    report.add_argument("kafka_result")
+    report.add_argument("job_results", nargs=len(SUITES))
     report.add_argument("updated")
     args = parser.parse_args()
     if args.command == "job-summary":
@@ -130,9 +133,7 @@ def main() -> None:
     elif args.command == "build-site":
         build_site(args.run_results, args.site)
     else:
-        report_summary(args.site, args.page_url,
-                       dict(zip(SUITES, (args.api_result, args.ui_result, args.kafka_result))),
-                       args.updated)
+        report_summary(args.site, args.page_url, dict(zip(SUITES, args.job_results)), args.updated)
 
 
 if __name__ == "__main__":

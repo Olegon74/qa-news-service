@@ -11,22 +11,23 @@
 - Kafka-тесты
 - Testcontainers-тесты
 
-В репозитории есть backend, frontend, API/UI автотесты и Kafka integration tests.
+В репозитории есть backend, frontend, API/UI автотесты и интеграционные тесты Kafka и WireMock.
 
 ## Allure Reports в GitHub Pages
 
 Отчёты публикует workflow [Test suites and Allure Pages](.github/workflows/allure-pages.yml):
 
 - [Главная страница отчётов](https://Olegon74.github.io/qa-news-service/)
-- [API tests](https://Olegon74.github.io/qa-news-service/api/)
-- [UI tests](https://Olegon74.github.io/qa-news-service/ui/)
-- [Kafka tests](https://Olegon74.github.io/qa-news-service/kafka/)
+- [API Report](https://Olegon74.github.io/qa-news-service/api/)
+- [UI Report](https://Olegon74.github.io/qa-news-service/ui/)
+- [Kafka Report](https://Olegon74.github.io/qa-news-service/kafka/)
+- [WireMock Report](https://Olegon74.github.io/qa-news-service/wiremock/)
 
-Workflow запускает три независимые jobs на `main` и для pull requests. После тестов `allure-report` собирает доступные результаты и публикует HTML только с `main`; для pull requests доступны только artifacts. В Actions → **Test suites and Allure Pages** → **Run workflow** можно выбрать `all`, `api`, `ui` или `kafka`. При выборе одной группы отчёты остальных групп сохраняются. Отчёты появятся по ссылкам после первого успешного запуска публикации.
+Workflow запускает четыре независимые jobs на `main` и для pull requests. После тестов `allure-report` собирает доступные результаты и публикует HTML с `main`. Для pull requests результаты доступны в artifacts. В Actions → **Test suites and Allure Pages** → **Run workflow** можно выбрать `all`, `api`, `ui`, `kafka` или `wiremock`. При выборе одной группы отчёты остальных групп сохраняются. Отчёты появятся по ссылкам после первого успешного запуска публикации.
 
 Перед первым запуском в GitHub откройте **Settings → Pages → Build and deployment → Source** и выберите **GitHub Actions**. В **Settings → Actions → General → Workflow permissions** разрешите **Read and write permissions**, чтобы workflow мог сохранять историю в ветке `allure-pages-state`. Для job `github-pages` не задавайте правило, которое блокирует публикацию с `main`. Убедитесь, что GitHub Pages разрешён для репозитория.
 
-Каждая test job загружает `allure-results` и Maven XML reports даже при падении тестов. API запросы/ответы (с маскировкой токенов и паролей), UI скриншоты и Kafka JSON-события хранятся как Allure attachments. Для Allure 2 предыдущая история API, UI и Kafka хранится отдельно в служебной ветке `allure-pages-state`; при следующей генерации она добавляется к результатам соответствующей группы. Если тесты упали, их job остаётся красной, но доступные результаты всё равно публикуются. Если тесты не создали ни одного Allure result, прежний отчёт сохраняется.
+Каждая test job загружает `allure-results` и Maven XML reports даже при падении тестов. API запросы/ответы (с маскировкой токенов и паролей), UI скриншоты, Kafka JSON-события и ответы WireMock хранятся как Allure attachments. История каждого отчёта хранится отдельно в служебной ветке `allure-pages-state` и добавляется при следующей генерации. Если тесты упали, их job остаётся красной, но доступные результаты всё равно публикуются. Если тесты не создали ни одного Allure result, прежний отчёт сохраняется.
 
 Локальные команды для тех же Maven-профилей:
 
@@ -35,9 +36,53 @@ cd backend
 mvn -B test -Pparallel-api -Dtag=API -Denv=dev
 mvn -B test -Pparallel-ui -Dtag=UI -Denv=dev
 mvn -B verify -Pkafka-it
+mvn -B -Pwiremock-tests verify
 ```
 
 API/UI команды требуют запущенные сервисы Docker Compose и параметры подключения, приведённые в workflow. Kafka integration tests поднимают Kafka и PostgreSQL через Testcontainers; для них нужен только Docker daemon.
+
+## WireMock Integration Testing
+
+При создании новости через `POST /api/news` можно указать необязательный `imageId`. News Service проверяет изображение через File Validation Service по `GET /api/files/{fileId}/validate`. Для валидного файла идентификатор сохраняется в PostgreSQL и возвращается в ответе. Если `imageId` отсутствует или равен `null`, проверка пропускается.
+
+Базовый URL задаётся переменной `FILE_SERVICE_URL` (по умолчанию `http://localhost:8090`). Таймауты подключения и чтения по умолчанию составляют 2 секунды каждый.
+
+```text
+RestAssured
+    |
+    v
+News API
+    |
+    +----> WireMock (File Validation Service)
+    |
+    v
+PostgreSQL
+```
+
+WireMock воспроизводит ответы внешнего сервиса. RestAssured обращается к запущенному Spring Boot приложению, а PostgreSQL запускается через Testcontainers. WireMock JUnit 5 Extension автоматически управляет сервером на динамическом порту и сбрасывает stubs и журнал запросов между тестами. Spring получает адрес через `@DynamicPropertySource` до создания HTTP-клиента.
+
+| Ответ File Validation Service | Результат News API |
+| --- | --- |
+| `200`, `valid=true` | `201 Created`, `imageId` сохранён |
+| `200`, `valid=false` | `422 Unprocessable Entity` |
+| `400 Bad Request` | `422 Unprocessable Entity` |
+| `404 Not Found` | `422 Unprocessable Entity` |
+| `500 Internal Server Error` | `502 Bad Gateway` |
+| `503 Service Unavailable` | `503 Service Unavailable` |
+| Задержка ответа больше read timeout | `504 Gateway Timeout` |
+| `200` с некорректным JSON | `502 Bad Gateway` |
+
+В каждом сценарии ошибки тест подтверждает отсутствие записи в PostgreSQL. Два дополнительных сценария проверяют ровно один `GET /api/files/img-123/validate` при наличии `imageId` и создание новости без обращений к WireMock при отсутствии поля.
+
+Для запуска нужны Java 21, Maven и запущенный Docker Engine. Выполните команду из корня репозитория.
+
+```bash
+mvn -B -f backend/pom.xml -Pwiremock-tests verify
+```
+
+Allure results сохраняются в `backend/target/allure-results/`. Maven XML reports находятся в `backend/target/failsafe-reports/`. Чтобы открыть локальный HTML-отчёт, выполните `mvn -f backend/pom.xml allure:serve` или `allure serve backend/target/allure-results` с установленным Allure CLI. В отчёте видны запрос и ответ News API, настроенный ответ WireMock, фактический статус, проверка PostgreSQL и проверка запросов WireMock.
+
+Job `wiremock-tests` запускается при push в `main` и в pull requests. Для отдельного запуска выберите **Actions → Test suites and Allure Pages → Run workflow → wiremock**. Скачайте Allure results и Maven reports из artifact `allure-results-wiremock` или откройте опубликованный отчёт после запуска с `main`. [WireMock Report](https://Olegon74.github.io/qa-news-service/wiremock/)
 
 ## Технологический стек
 

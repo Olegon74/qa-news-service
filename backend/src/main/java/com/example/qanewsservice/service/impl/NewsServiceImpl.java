@@ -1,5 +1,6 @@
 package com.example.qanewsservice.service.impl;
 
+import com.example.qanewsservice.client.FileValidationClient;
 import com.example.qanewsservice.dto.request.CreateNewsRequest;
 import com.example.qanewsservice.dto.request.UpdateNewsRequest;
 import com.example.qanewsservice.dto.response.NewsResponse;
@@ -29,10 +30,14 @@ public class NewsServiceImpl implements NewsService {
     private final NewsRepository newsRepository;
     private final NewsMapper newsMapper;
     private final ApplicationEventPublisher eventPublisher;
+    private final FileValidationClient fileValidationClient;
 
     @Override
     @Transactional
     public NewsResponse createNews(CreateNewsRequest request) {
+        if (request.getImageId() != null) {
+            fileValidationClient.validate(request.getImageId());
+        }
         News news = newsRepository.save(newsMapper.toEntity(request));
         return newsMapper.toResponse(news);
     }
