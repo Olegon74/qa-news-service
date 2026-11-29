@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News 5a707108 All the King's Men","previewText":"Preview 47f11c2c: Natus qui aliquam cum repudiandae est soluta maxime id dicta quos doloremque ut.","fullText":"Full text 3ee46400. Tenetur ab et animi nemo sequi optio voluptate. Rerum tempora ullam excepturi quod possimus dolor aliquam. Soluta ad blanditiis sint sed minus quia.","author":"QA Author ea661cde"}

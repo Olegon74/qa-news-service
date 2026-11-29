@@ -1,0 +1,4 @@
+PUT http://localhost:8080/api/news/22
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"Updated TEST News 7aa941a2 Absalom, Absalom!","previewText":"Updated Preview 049ea12a: Repellat sit eligendi autem id hic recusandae nostrum voluptatibus sunt dicta dolorum animi.","fullText":"Updated Full text 53af6b90. Quisquam ea iste ipsum itaque est. Voluptate saepe consequatur. Minima pariatur ea quisquam dolores.","author":"Updated QA Author a3685087"}

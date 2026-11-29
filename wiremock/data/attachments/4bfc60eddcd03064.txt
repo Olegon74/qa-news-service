@@ -1,0 +1,3 @@
+GET /api/files/img-123/validate
+HTTP 503
+Delay (ms) = 0

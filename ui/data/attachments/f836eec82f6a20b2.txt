@@ -1,0 +1,16 @@
+Status: 200
+Headers: Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Sun, 29 Nov 2026 14:43:36 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+Body: [{"id":3,"title":"TEST News d3a18755 Far From the Madding Crowd","previewText":"Preview 213e2cb2: Quia accusamus quia id nam nemo deleniti quis.","fullText":"Full text dbc8593f. Ipsam cupiditate quia. Libero quia sit. Non autem inventore numquam veniam dolor aperiam. Consectetur dolor voluptatem et. Optio quas atque provident.","author":"QA Author 477a041f","status":"ARCHIVED","createdAt":"2026-11-29T14:43:32.22028","updatedAt":"2026-11-29T14:43:32.485469","publishedAt":"2026-11-29T14:43:32.408052","archivedAt":"2026-11-29T14:43:32.483972"},{"id":4,"title":"TEST News 7f4c55a7 Blood's a Rover","previewText":"Preview ba2087dd: Explicabo earum laborum et voluptas ad explicabo et aperiam totam saepe vitae.","fullText":"Full text fb05d109. Corporis optio animi. Ut quis quia sed esse qui voluptatem ex. Rerum et est culpa quasi.","author":"QA Author 591ebfc0","status":"DRAFT","createdAt":"2026-11-29T14:43:32.731119","updatedAt":"2026-11-29T14:43:32.731119","publishedAt":null,"archivedAt":null},{"id":5,"title":"TEST News a5846d48 Jacob Have I Loved","previewText":"Preview 9bca150b: Delectus asperiores corrupti in iste sequi culpa porro officia vero qui voluptatem est.","fullText":"Full text 5bf2490e. Fugiat ea ex. Qui in aspernatur quia commodi. Aut expedita recusandae voluptas porro quia. Totam quasi assumenda et sint in velit quaerat.","author":"QA Author 022c712e","status":"DRAFT","createdAt":"2026-11-29T14:43:36.121992","updatedAt":"2026-11-29T14:43:36.121992","publishedAt":null,"archivedAt":null}]

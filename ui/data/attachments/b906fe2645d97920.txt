@@ -1,0 +1,16 @@
+Status: 201
+Headers: Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Sun, 29 Nov 2026 14:43:38 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+Body: {"id":7,"title":"TEST News 0044724a O Jerusalem!","previewText":"Preview af35da93: Voluptatibus dolores saepe dolor quo libero qui nihil.","fullText":"Full text e95e6c74. Quia cupiditate corrupti ut. Corrupti inventore aut velit veritatis non. Est eos ad vitae. Sunt et rerum odit numquam iste vel corrupti. Minima consequatur voluptatem quisquam consequatur fugit ducimus.","author":"QA Author 6af8a51c","status":"DRAFT","createdAt":"2026-11-29T14:43:38.052898581","updatedAt":"2026-11-29T14:43:38.052898581","publishedAt":null,"archivedAt":null}

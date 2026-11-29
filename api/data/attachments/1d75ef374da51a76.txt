@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News db88c092 Things Fall Apart","previewText":"Preview 1e8384dc: Sunt ex libero voluptatem cum laudantium itaque totam dolor perspiciatis placeat soluta dolorum.","fullText":"Full text ad81bf33. Maiores aliquid non sint sunt magni eveniet et. Nihil ullam repudiandae est laboriosam ipsum cum. Quasi distinctio ducimus illo minima ab quisquam sed. Corrupti quis cum delectus facere expedita. Aperiam et qui eos iure a debitis maiores.","author":"QA Author a3992660"}

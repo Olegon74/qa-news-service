@@ -1,0 +1,4 @@
+GET /api/files/img-123/validate
+HTTP 200
+Delay (ms) = 0
+{"fileId":

@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News c1275d22 The Last Temptation","previewText":"Preview 152ee3b7: Dolor labore vitae ut quas quibusdam animi beatae.","fullText":"Full text 21935ef9. Cum ipsam minima rem assumenda quod voluptatem. Et et aperiam expedita atque nisi voluptatem iste. Sint possimus quos sed rerum.","author":"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"}

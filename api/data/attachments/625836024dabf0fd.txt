@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News 4894e5cb A Time of Gifts","previewText":"Preview cc3e1a37: Ut velit possimus animi molestiae sunt dolores molestias.","fullText":"Full text f92bcbc4. Debitis incidunt quia consequatur. Corrupti quisquam nihil. Animi animi minus porro quia quia.","author":"QA Author 463dcb31"}

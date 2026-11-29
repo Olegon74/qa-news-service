@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News f4c35434 Rosemary Sutcliff","previewText":"Preview 28864f9b: Autem qui doloremque cumque esse assumenda dignissimos nostrum voluptates harum illo est distinctio.","fullText":"Full text d2b87ba7. Qui iusto explicabo praesentium. Ipsa optio repellat expedita. Minus aspernatur architecto sit ut cumque. Vel incidunt qui facilis in. Explicabo nihil minus vitae nesciunt.","author":"QA Author 5229f1b5"}

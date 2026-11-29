@@ -1,0 +1,16 @@
+Status: 200
+Headers: Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Sun, 29 Nov 2026 14:42:50 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+Body: [{"id":13,"title":"TEST News f4c35434 Rosemary Sutcliff","previewText":"Preview 28864f9b: Autem qui doloremque cumque esse assumenda dignissimos nostrum voluptates harum illo est distinctio.","fullText":"Full text d2b87ba7. Qui iusto explicabo praesentium. Ipsa optio repellat expedita. Minus aspernatur architecto sit ut cumque. Vel incidunt qui facilis in. Explicabo nihil minus vitae nesciunt.","author":"QA Author 5229f1b5","status":"DRAFT","createdAt":"2026-11-29T14:42:50.448","updatedAt":"2026-11-29T14:42:50.448","publishedAt":null,"archivedAt":null}]

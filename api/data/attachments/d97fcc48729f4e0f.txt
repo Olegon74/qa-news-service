@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News be49dc8d The Painted Veil","previewText":"Preview eced5e00: Qui placeat consequuntur aut esse eligendi provident dolor quibusdam reiciendis similique voluptatem ut.","fullText":"Full text 58542c85. Voluptates vero reprehenderit. Sed eius est qui rem nulla repellendus sit. Saepe doloribus ipsam aut aut nostrum occaecati. Molestias asperiores dicta accusamus velit modi hic harum.","author":"QA Author 2106eb8a"}

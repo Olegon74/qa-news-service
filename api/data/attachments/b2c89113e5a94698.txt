@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News 24df030d The Little Foxes","previewText":"Preview d5e36ab7: Maxime sapiente omnis vel qui ratione et nobis eos dolores unde.","fullText":"Full text 603d4a5d. Dolor accusamus commodi expedita unde optio. Excepturi ipsa voluptas. Numquam ipsam pariatur. Laudantium blanditiis pariatur quia voluptatibus.","author":"QA Author c87ec02a"}

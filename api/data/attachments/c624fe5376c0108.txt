@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News 75fc7cdd The House of Mirth","previewText":"Preview db5cacd4: Ipsum quis excepturi maiores rem cum delectus libero.","fullText":"Full text 6f3a1e64. Qui doloremque et voluptatem aliquam est excepturi. Voluptatem doloribus et nihil earum qui. Sed atque occaecati ipsam possimus provident. Iure numquam voluptatem voluptatum fugiat cumque veritatis. Est mollitia suscipit voluptatem sint.","author":"QA Author 5ad10c3b"}

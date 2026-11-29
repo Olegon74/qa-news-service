@@ -1,0 +1,16 @@
+Status: 201
+Headers: Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Sun, 29 Nov 2026 14:41:52 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+Body: {"id":3,"title":"WireMock integration bed574ed-7452-4635-9ff7-f14b5b419805","previewText":"Integration preview","fullText":"Integration test content","author":"WireMock IT","status":"DRAFT","createdAt":"2026-11-29T14:41:52.268303458","updatedAt":"2026-11-29T14:41:52.268303458","publishedAt":null,"archivedAt":null}

@@ -1,0 +1,16 @@
+Status: 201
+Headers: Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Sun, 29 Nov 2026 14:43:37 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+Body: {"id":6,"title":"TEST News 5f7d00a9 I Know Why the Caged Bird Sings","previewText":"Preview e3bdaf69: Assumenda velit ex perferendis odit sunt adipisci vero quam voluptatem.","fullText":"Full text 63ae9e20. Dolore eum minima quibusdam voluptatum debitis. Cumque ut et asperiores cupiditate eaque hic. Quia et accusantium a est nam. A adipisci et molestiae qui. Accusantium aut ducimus doloremque veritatis laudantium voluptas.","author":"QA Author c906b057","status":"DRAFT","createdAt":"2026-11-29T14:43:37.685714672","updatedAt":"2026-11-29T14:43:37.685714672","publishedAt":null,"archivedAt":null}

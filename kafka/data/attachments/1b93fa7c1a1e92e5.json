@@ -1,0 +1,9 @@
+{
+  "eventId" : "7d2ed472-7610-4a55-8644-3a93d5ae715b",
+  "eventType" : "NEWS_PUBLISHED",
+  "newsId" : 10,
+  "title" : "Kafka integration 35282f30-0813-4a85-984d-d0e6201eb280",
+  "status" : "PUBLISHED",
+  "occurredAt" : "2026-11-29T14:42:12.827639633Z",
+  "publishedAt" : "2026-11-29T14:42:12.827469Z"
+}

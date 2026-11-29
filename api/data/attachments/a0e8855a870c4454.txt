@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News 52a86a60 What's Become of Waring","previewText":"Preview 2ad40d95: Saepe autem at incidunt corporis dolores labore assumenda aut sint dolorem.","fullText":"Full text e219839e. Repudiandae in assumenda et ut. Est iusto aliquid animi nisi nihil laborum. Sit aut enim dolores sapiente consectetur. Vitae odit numquam corrupti facilis id eos.","author":"QA Author 86f5245f"}

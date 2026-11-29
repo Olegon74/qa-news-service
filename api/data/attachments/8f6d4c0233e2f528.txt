@@ -1,0 +1,16 @@
+Status: 200
+Headers: Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Sun, 29 Nov 2026 14:42:51 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+Body: {"id":20,"title":"Updated TEST News 8a016ba8 The Moving Finger","previewText":"Updated Preview 550b1094: Fugit recusandae praesentium accusamus omnis expedita doloremque autem omnis ut.","fullText":"Updated Full text 5be3ef76. Officiis delectus doloremque. Culpa maxime ratione autem est. Officiis neque dolores eveniet. Similique quo eveniet.","author":"Updated QA Author 65d0c5ea","status":"PUBLISHED","createdAt":"2026-11-29T14:42:50.996885","updatedAt":"2026-11-29T14:42:51.03367","publishedAt":"2026-11-29T14:42:51.01177","archivedAt":null}

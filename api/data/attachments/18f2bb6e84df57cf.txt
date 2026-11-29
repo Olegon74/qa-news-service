@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News 0426c2b7 Clouds of Witness","previewText":"Preview 9d0a140c: Quisquam velit id amet odit et iste in ea neque error et expedita.","fullText":"Full text a9016ad7. Dolorem expedita aut. Vel deleniti iste eius id sint dolor. Doloremque autem qui. Quia ex voluptatum aut similique porro.","author":"QA Author 87d694b8"}

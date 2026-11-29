@@ -1,0 +1,16 @@
+Status: 200
+Headers: Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Sun, 29 Nov 2026 14:42:48 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+Body: {"id":4,"title":"TEST News 7e38e3a4 In Death Ground","previewText":"Preview b653052f: Quis accusantium ea sed architecto maxime molestias ad exercitationem commodi modi reprehenderit.","fullText":"Full text 9e764ecd. Quia sunt doloribus ut ducimus similique aliquid id. Ipsa et qui accusantium et explicabo. Consequatur magnam vitae quisquam suscipit itaque. Consequuntur non hic. Et et impedit illo velit eius repellendus.","author":"QA Author 43576c22","status":"ARCHIVED","createdAt":"2026-11-29T14:42:48.392522","updatedAt":"2026-11-29T14:42:48.426127","publishedAt":"2026-11-29T14:42:48.425738","archivedAt":"2026-11-29T14:42:48.461475"}

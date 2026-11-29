@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News 4b42a5ea Eyeless in Gaza","previewText":"Preview 9736f607: Ipsam doloribus hic voluptate natus rem iste eos accusamus voluptatem veniam dignissimos quo.","fullText":"Full text 5a9f4810. Consequatur dolor repellat vero in occaecati quasi vel. Natus earum aut. Libero quas dolor. Qui libero ut non voluptatem qui temporibus. Voluptas ut aut amet sed excepturi.","author":"QA Author 9043fc79"}

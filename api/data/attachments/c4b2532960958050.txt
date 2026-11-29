@@ -1,0 +1,16 @@
+Status: 201
+Headers: Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Sun, 29 Nov 2026 14:42:49 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+Body: {"id":5,"title":"TEST News 75fc7cdd The House of Mirth","previewText":"Preview db5cacd4: Ipsum quis excepturi maiores rem cum delectus libero.","fullText":"Full text 6f3a1e64. Qui doloremque et voluptatem aliquam est excepturi. Voluptatem doloribus et nihil earum qui. Sed atque occaecati ipsam possimus provident. Iure numquam voluptatem voluptatum fugiat cumque veritatis. Est mollitia suscipit voluptatem sint.","author":"QA Author 5ad10c3b","status":"DRAFT","createdAt":"2026-11-29T14:42:49.27122644","updatedAt":"2026-11-29T14:42:49.27122644","publishedAt":null,"archivedAt":null}

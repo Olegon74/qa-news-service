@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News 287e07e2 Those Barren Leaves, Thrones, Dominations","previewText":"Preview 58fbd12f: Tenetur accusantium dolorem eos sequi debitis et accusantium modi dicta.","fullText":"Full text 2884bfe6. Maiores vitae non sunt et neque dignissimos. Rem eveniet et at quisquam voluptatem excepturi. Repudiandae eos molestias neque illum totam. Nesciunt sit cumque magni aut ipsa autem.","author":"QA Author f42bbc43"}

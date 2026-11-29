@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News 8233909d Shall not Perish","previewText":"Preview 6fb134c4: Et velit qui deserunt illo dignissimos perferendis enim aut accusamus sint ut.","fullText":"Full text 08b07dfb. Magni vel odio et vitae pariatur vitae possimus. Delectus dolor aut rerum blanditiis laudantium. Nihil deserunt similique praesentium et.","author":"QA Author 95153554"}

@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News 7e38e3a4 In Death Ground","previewText":"Preview b653052f: Quis accusantium ea sed architecto maxime molestias ad exercitationem commodi modi reprehenderit.","fullText":"Full text 9e764ecd. Quia sunt doloribus ut ducimus similique aliquid id. Ipsa et qui accusantium et explicabo. Consequatur magnam vitae quisquam suscipit itaque. Consequuntur non hic. Et et impedit illo velit eius repellendus.","author":"QA Author 43576c22"}

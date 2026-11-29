@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News d0d28fe6 For a Breath I Tarry","previewText":"Preview ef7a66ff: Laudantium iusto officiis soluta recusandae est deserunt doloremque ex.","fullText":"Full text 57c47b5e. Mollitia aspernatur quaerat aliquam asperiores a. Rem ut veniam quia ipsa. Molestias nostrum animi repudiandae laudantium autem eum facere.","author":"QA Author a1bd68c7"}

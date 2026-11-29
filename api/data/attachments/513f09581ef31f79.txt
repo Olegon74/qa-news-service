@@ -1,0 +1,4 @@
+PUT http://localhost:8080/api/news/21
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"Updated TEST News 26a70bd6 The Widening Gyre","previewText":"Updated Preview fa7e8b80: Possimus nesciunt quidem ratione est enim ad reprehenderit est laborum sit aut.","fullText":"Updated Full text 164b57b8. Ut placeat consequatur placeat ut. Autem nesciunt numquam tempora aperiam quas provident similique. Quod molestias voluptas rem maiores voluptas soluta. Qui possimus minus ipsam. Reiciendis porro fuga saepe voluptatibus est modi enim.","author":"Updated QA Author 32554faf"}

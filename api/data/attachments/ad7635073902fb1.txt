@@ -1,0 +1,16 @@
+Status: 200
+Headers: Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Sun, 29 Nov 2026 14:42:50 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+Body: {"id":12,"title":"TEST News e9a146ee The Daffodil Sky","previewText":"Preview 3a5cc386: Perspiciatis architecto illo eaque at possimus exercitationem harum quas nobis et.","fullText":"Full text d93abdb5. Saepe nihil impedit. Quia magni ut quia aliquid culpa libero quas. Et molestiae eligendi nam. Dicta aut sapiente similique qui. Voluptate corrupti perferendis autem accusantium voluptatum earum.","author":"QA Author 8ae07ae1","status":"DRAFT","createdAt":"2026-11-29T14:42:50.34296","updatedAt":"2026-11-29T14:42:50.34296","publishedAt":null,"archivedAt":null}

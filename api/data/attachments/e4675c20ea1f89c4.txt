@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News 1c2f40bd As I Lay Dying","previewText":"Preview 1c066ca4: Aut eveniet praesentium accusamus aliquid molestias eos recusandae dolor quia ratione.","fullText":"Full text 5e1e18c6. Impedit ut voluptatum officia. Excepturi quia ea iste earum qui eos id. Modi consequatur aliquam natus sunt.","author":""}

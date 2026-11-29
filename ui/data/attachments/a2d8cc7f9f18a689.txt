@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News 7f4c55a7 Blood's a Rover","previewText":"Preview ba2087dd: Explicabo earum laborum et voluptas ad explicabo et aperiam totam saepe vitae.","fullText":"Full text fb05d109. Corporis optio animi. Ut quis quia sed esse qui voluptatem ex. Rerum et est culpa quasi.","author":"QA Author 591ebfc0"}

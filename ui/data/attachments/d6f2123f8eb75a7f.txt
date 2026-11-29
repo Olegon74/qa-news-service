@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News 5f7d00a9 I Know Why the Caged Bird Sings","previewText":"Preview e3bdaf69: Assumenda velit ex perferendis odit sunt adipisci vero quam voluptatem.","fullText":"Full text 63ae9e20. Dolore eum minima quibusdam voluptatum debitis. Cumque ut et asperiores cupiditate eaque hic. Quia et accusantium a est nam. A adipisci et molestiae qui. Accusantium aut ducimus doloremque veritatis laudantium voluptas.","author":"QA Author c906b057"}

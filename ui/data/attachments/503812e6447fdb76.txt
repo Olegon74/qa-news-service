@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News 31c4f3fc Death Be Not Proud","previewText":"Preview 413cc73f: Nemo excepturi ut ut id quibusdam veniam dolore quo nisi.","fullText":"Full text 10ca134c. Possimus eius totam. Nihil optio ut. Autem saepe vitae vel eos quia. Beatae impedit esse consectetur et ratione officiis excepturi.","author":"QA Author 0805414d"}

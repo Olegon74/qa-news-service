@@ -1,0 +1,16 @@
+Status: 200
+Headers: Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Sun, 29 Nov 2026 14:42:50 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+Body: {"id":17,"title":"TEST News db88c092 Things Fall Apart","previewText":"Preview 1e8384dc: Sunt ex libero voluptatem cum laudantium itaque totam dolor perspiciatis placeat soluta dolorum.","fullText":"Full text ad81bf33. Maiores aliquid non sint sunt magni eveniet et. Nihil ullam repudiandae est laboriosam ipsum cum. Quasi distinctio ducimus illo minima ab quisquam sed. Corrupti quis cum delectus facere expedita. Aperiam et qui eos iure a debitis maiores.","author":"QA Author a3992660","status":"PUBLISHED","createdAt":"2026-11-29T14:42:50.789615","updatedAt":"2026-11-29T14:42:50.789615","publishedAt":"2026-11-29T14:42:50.807632","archivedAt":null}

@@ -1,0 +1,16 @@
+Status: 200
+Headers: Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Sun, 29 Nov 2026 14:42:51 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+Body: {"id":22,"title":"TEST News 27d1be55 The Violent Bear It Away","previewText":"Preview ab308d47: Quas laboriosam at natus sint ut aut quia est sequi.","fullText":"Full text faf47950. Autem neque ut. Voluptatem dicta similique et ipsum eveniet. Corrupti ut eius exercitationem.","author":"QA Author 27cce2dc","status":"PUBLISHED","createdAt":"2026-11-29T14:42:51.109954","updatedAt":"2026-11-29T14:42:51.109954","publishedAt":"2026-11-29T14:42:51.130038","archivedAt":null}

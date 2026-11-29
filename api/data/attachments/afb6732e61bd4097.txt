@@ -1,0 +1,16 @@
+Status: 200
+Headers: Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Sun, 29 Nov 2026 14:42:50 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+Body: {"id":14,"title":"TEST News 287e07e2 Those Barren Leaves, Thrones, Dominations","previewText":"Preview 58fbd12f: Tenetur accusantium dolorem eos sequi debitis et accusantium modi dicta.","fullText":"Full text 2884bfe6. Maiores vitae non sunt et neque dignissimos. Rem eveniet et at quisquam voluptatem excepturi. Repudiandae eos molestias neque illum totam. Nesciunt sit cumque magni aut ipsa autem.","author":"QA Author f42bbc43","status":"ARCHIVED","createdAt":"2026-11-29T14:42:50.552363","updatedAt":"2026-11-29T14:42:50.570195","publishedAt":"2026-11-29T14:42:50.569776","archivedAt":"2026-11-29T14:42:50.597878"}

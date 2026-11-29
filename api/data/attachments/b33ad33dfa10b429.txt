@@ -1,0 +1,16 @@
+Status: 200
+Headers: Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Sun, 29 Nov 2026 14:42:51 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+Body: {"id":20,"title":"TEST News caafe634 The Violent Bear It Away","previewText":"Preview 39f15568: Inventore occaecati harum minima aut beatae voluptas sed alias velit unde tempore ut.","fullText":"Full text 24055961. Nisi voluptas ut ea illum deserunt illum voluptatem. Molestiae cum voluptates. Repellat eum harum.","author":"QA Author edb49027","status":"PUBLISHED","createdAt":"2026-11-29T14:42:50.996885","updatedAt":"2026-11-29T14:42:50.996885","publishedAt":"2026-11-29T14:42:51.01177","archivedAt":null}

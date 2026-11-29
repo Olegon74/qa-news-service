@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA","previewText":"Preview 8c501b74: Repellendus et provident atque voluptatem facere odit natus.","fullText":"Full text 9c35c3d3. Perferendis autem quis. Ipsum nostrum nihil nihil placeat consequatur. Repellendus et blanditiis quisquam reiciendis sed numquam vel.","author":"QA Author edad3903"}

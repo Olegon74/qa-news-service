@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News 08856185 Vile Bodies","previewText":"Preview 27ca8db7: Consequatur officia nemo impedit unde placeat voluptatem deserunt praesentium sit quia quia.","fullText":"Full text ec668241. Qui molestiae et et rerum aut iste consequuntur. Voluptatum voluptas eligendi adipisci quos aperiam ex quis. Ratione ipsa aspernatur exercitationem optio adipisci. Ea dicta aperiam animi accusantium.","author":"QA Author ff027ec7"}

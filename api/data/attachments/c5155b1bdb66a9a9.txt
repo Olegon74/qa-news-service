@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News d2f1ec75 Pale Kings and Princes","previewText":"Preview e77415e7: Et quia quia ipsa facere fugiat voluptas architecto aut eum.","fullText":"Full text edb2e60d. Exercitationem cum est iusto fugiat molestiae. Ipsam maiores quam dolorum nobis est voluptate. Et hic impedit.","author":"QA Author b35ef322"}

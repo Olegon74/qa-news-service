@@ -1,0 +1,4 @@
+POST http://localhost:41015/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"fullText":"Integration test content","imageId":"img-123","previewText":"Integration preview","title":"WireMock integration b793d6e6-f42d-4ac4-9986-38af01e4c449","author":"WireMock IT"}

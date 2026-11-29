@@ -1,0 +1,16 @@
+Status: 201
+Headers: Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Sun, 29 Nov 2026 14:43:38 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+Body: {"id":8,"title":"TEST News 31c4f3fc Death Be Not Proud","previewText":"Preview 413cc73f: Nemo excepturi ut ut id quibusdam veniam dolore quo nisi.","fullText":"Full text 10ca134c. Possimus eius totam. Nihil optio ut. Autem saepe vitae vel eos quia. Beatae impedit esse consectetur et ratione officiis excepturi.","author":"QA Author 0805414d","status":"DRAFT","createdAt":"2026-11-29T14:43:38.162183337","updatedAt":"2026-11-29T14:43:38.162183337","publishedAt":null,"archivedAt":null}

@@ -1,0 +1,16 @@
+Status: 201
+Headers: Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Sun, 29 Nov 2026 14:42:51 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+Body: {"id":23,"title":"TEST News 0bbeff26 Tirra Lirra by the River","previewText":"Preview 3d6b1005: Harum velit ullam dolores eveniet nobis ipsam ut consequatur ab in minus odio.","fullText":"Full text d71c5eba. Autem natus asperiores doloribus fugit. Magni assumenda dolor at aut eveniet voluptatem. Dolores debitis natus reiciendis vitae enim id. Rerum voluptatibus et provident.","author":"QA Author e91d2a22","status":"DRAFT","createdAt":"2026-11-29T14:42:51.198270685","updatedAt":"2026-11-29T14:42:51.198270685","publishedAt":null,"archivedAt":null}

@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News 6228f1c1 Precious Bane","previewText":"Preview 10fdd7cd: Enim deserunt nulla vel voluptatibus quia nam odio ut quidem eum tempora eius.","fullText":"Full text fdabef56. Non et ullam similique facilis rerum. Fuga fuga eligendi similique praesentium itaque omnis. Corporis mollitia qui sed aliquid laboriosam eos. Ut quod odio magnam. Cumque enim molestiae magnam in ad.","author":"QA Author 4469d748"}

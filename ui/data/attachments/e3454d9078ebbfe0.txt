@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News fa0f7e10 Vanity Fair","previewText":"Preview a9402d32: Repellendus rem impedit ab eum vel totam voluptates qui quis et soluta mollitia.","fullText":"Full text d7c59eb2. Officia doloribus ducimus modi quae quis. Nihil voluptatem iste iure nobis facilis dolorum deserunt. Consequatur cumque id expedita vel sapiente et. Architecto quibusdam explicabo qui pariatur. Est vel voluptates iste harum unde nihil.","author":"QA Author c744e3e9"}

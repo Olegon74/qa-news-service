@@ -1,0 +1,4 @@
+"Epic","Feature","Story","FAILED","BROKEN","PASSED","SKIPPED","UNKNOWN"
+"External Service Integration","File Validation","Handling file validation errors","0","0","7","0","0"
+"External Service Integration","File Validation","Verifying outbound HTTP requests","0","0","2","0","0"
+"External Service Integration","File Validation","Saving news with a valid image","0","0","1","0","0"

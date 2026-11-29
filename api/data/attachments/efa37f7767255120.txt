@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News e053edd4 All Passion Spent","previewText":"Preview 73e61c02: Et voluptates architecto quo in at cum unde.","fullText":"Full text 10addf91. Maxime corporis voluptates et sequi. Rem cumque quia quo architecto doloremque. Nemo perspiciatis autem eum id vitae aut quod. Nesciunt unde qui ipsum. Perferendis harum quia animi ducimus omnis molestias.","author":"QA Author c6bf8578"}

@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News d3a18755 Far From the Madding Crowd","previewText":"Preview 213e2cb2: Quia accusamus quia id nam nemo deleniti quis.","fullText":"Full text dbc8593f. Ipsam cupiditate quia. Libero quia sit. Non autem inventore numquam veniam dolor aperiam. Consectetur dolor voluptatem et. Optio quas atque provident.","author":"QA Author 477a041f"}

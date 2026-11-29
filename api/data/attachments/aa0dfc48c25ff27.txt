@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News 27d1be55 The Violent Bear It Away","previewText":"Preview ab308d47: Quas laboriosam at natus sint ut aut quia est sequi.","fullText":"Full text faf47950. Autem neque ut. Voluptatem dicta similique et ipsum eveniet. Corrupti ut eius exercitationem.","author":"QA Author 27cce2dc"}

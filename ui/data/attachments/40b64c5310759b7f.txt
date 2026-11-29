@@ -1,0 +1,16 @@
+Status: 201
+Headers: Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Sun, 29 Nov 2026 14:43:27 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+Body: {"id":2,"title":"TEST News 5a707108 All the King's Men","previewText":"Preview 47f11c2c: Natus qui aliquam cum repudiandae est soluta maxime id dicta quos doloremque ut.","fullText":"Full text 3ee46400. Tenetur ab et animi nemo sequi optio voluptate. Rerum tempora ullam excepturi quod possimus dolor aliquam. Soluta ad blanditiis sint sed minus quia.","author":"QA Author ea661cde","status":"DRAFT","createdAt":"2026-11-29T14:43:27.26123023","updatedAt":"2026-11-29T14:43:27.26123023","publishedAt":null,"archivedAt":null}

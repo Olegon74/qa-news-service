@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News 0044724a O Jerusalem!","previewText":"Preview af35da93: Voluptatibus dolores saepe dolor quo libero qui nihil.","fullText":"Full text e95e6c74. Quia cupiditate corrupti ut. Corrupti inventore aut velit veritatis non. Est eos ad vitae. Sunt et rerum odit numquam iste vel corrupti. Minima consequatur voluptatem quisquam consequatur fugit ducimus.","author":"QA Author 6af8a51c"}

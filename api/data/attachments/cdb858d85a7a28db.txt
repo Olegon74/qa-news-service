@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"","previewText":"Preview 0fc57db5: Modi qui rerum et neque ducimus qui deleniti quia dignissimos consectetur ducimus.","fullText":"Full text 982cc4f8. Omnis sit aut. Pariatur repudiandae et. Culpa cupiditate vero. Qui soluta corrupti est et labore. Ad ut rerum sunt assumenda sequi quod nihil.","author":"QA Author 410f10be"}

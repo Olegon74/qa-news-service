@@ -1,0 +1,16 @@
+Status: 200
+Headers: Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Sun, 29 Nov 2026 14:42:51 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+Body: {"id":23,"title":"Updated TEST News ea38b140 A Time to Kill","previewText":"Updated Preview 94215826: Asperiores consequatur tempore quo laudantium ut voluptatem est nam aut totam sit rerum.","fullText":"Updated Full text 8e488913. Non maxime dolor. Est sit est consectetur dolores sed dicta vero. Amet occaecati dolor assumenda ut aut. Totam consequatur aut consequatur quia corporis quas.","author":"Updated QA Author 77c90ca7","status":"DRAFT","createdAt":"2026-11-29T14:42:51.198271","updatedAt":"2026-11-29T14:42:51.220921","publishedAt":null,"archivedAt":null}

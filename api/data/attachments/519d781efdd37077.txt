@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News 60ccb800 If Not Now, When?","previewText":"Preview 4671a05d: Ipsa assumenda fugit aut distinctio enim perferendis et voluptates officia dolorem aut error.","fullText":"","author":"QA Author 08023c64"}

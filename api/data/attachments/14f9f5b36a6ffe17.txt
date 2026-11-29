@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News e9a146ee The Daffodil Sky","previewText":"Preview 3a5cc386: Perspiciatis architecto illo eaque at possimus exercitationem harum quas nobis et.","fullText":"Full text d93abdb5. Saepe nihil impedit. Quia magni ut quia aliquid culpa libero quas. Et molestiae eligendi nam. Dicta aut sapiente similique qui. Voluptate corrupti perferendis autem accusantium voluptatum earum.","author":"QA Author 8ae07ae1"}

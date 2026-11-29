@@ -1,0 +1,16 @@
+Status: 200
+Headers: Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Sun, 29 Nov 2026 14:42:46 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+Body: {"id":1,"title":"TEST News 0f247460 The Golden Apples of the Sun","previewText":"Preview e1c1252c: Maiores vel et minus temporibus mollitia voluptatem rerum consequatur quos.","fullText":"Full text fa247622. Rerum molestias quos doloremque animi. Ipsum ab sed autem facere harum. Error beatae quam. Fugiat eligendi voluptatem labore occaecati.","author":"QA Author 7aaaed59","status":"PUBLISHED","createdAt":"2026-11-29T14:42:45.877365","updatedAt":"2026-11-29T14:42:45.877365","publishedAt":"2026-11-29T14:42:45.96877","archivedAt":null}

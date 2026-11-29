@@ -1,0 +1,4 @@
+PUT http://localhost:8080/api/news/23
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"Updated TEST News ea38b140 A Time to Kill","previewText":"Updated Preview 94215826: Asperiores consequatur tempore quo laudantium ut voluptatem est nam aut totam sit rerum.","fullText":"Updated Full text 8e488913. Non maxime dolor. Est sit est consectetur dolores sed dicta vero. Amet occaecati dolor assumenda ut aut. Totam consequatur aut consequatur quia corporis quas.","author":"Updated QA Author 77c90ca7"}

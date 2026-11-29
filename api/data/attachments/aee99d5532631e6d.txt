@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News a4bd82f9 Taming a Sea Horse","previewText":"","fullText":"Full text a1a0809e. Adipisci rerum rerum facere. Sed eum explicabo molestiae. Reprehenderit autem esse quia explicabo. Est ullam reiciendis ea cum.","author":"QA Author 6fe6d98d"}

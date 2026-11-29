@@ -1,0 +1,16 @@
+Status: 200
+Headers: Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Sun, 29 Nov 2026 14:42:48 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+Body: {"id":2,"title":"TEST News 24df030d The Little Foxes","previewText":"Preview d5e36ab7: Maxime sapiente omnis vel qui ratione et nobis eos dolores unde.","fullText":"Full text 603d4a5d. Dolor accusamus commodi expedita unde optio. Excepturi ipsa voluptas. Numquam ipsam pariatur. Laudantium blanditiis pariatur quia voluptatibus.","author":"QA Author c87ec02a","status":"PUBLISHED","createdAt":"2026-11-29T14:42:48.168538","updatedAt":"2026-11-29T14:42:48.168538","publishedAt":"2026-11-29T14:42:48.193798","archivedAt":null}

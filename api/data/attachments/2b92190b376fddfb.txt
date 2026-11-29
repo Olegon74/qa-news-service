@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News 4673bcb6 The Heart Is Deceitful Above All Things","previewText":"Preview 0d34b9e0: Dolorum mollitia ipsum molestiae praesentium esse doloremque ut.","fullText":"Full text 2fed799e. Aspernatur maxime libero. Nostrum occaecati est ipsa et atque eum omnis. Reprehenderit consequatur natus repellat sed.","author":"QA Author eac98a3e"}

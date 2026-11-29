@@ -1,0 +1,16 @@
+Status: 201
+Headers: Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Sun, 29 Nov 2026 14:43:27 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+Body: {"id":1,"title":"TEST News fa0f7e10 Vanity Fair","previewText":"Preview a9402d32: Repellendus rem impedit ab eum vel totam voluptates qui quis et soluta mollitia.","fullText":"Full text d7c59eb2. Officia doloribus ducimus modi quae quis. Nihil voluptatem iste iure nobis facilis dolorum deserunt. Consequatur cumque id expedita vel sapiente et. Architecto quibusdam explicabo qui pariatur. Est vel voluptates iste harum unde nihil.","author":"QA Author c744e3e9","status":"DRAFT","createdAt":"2026-11-29T14:43:27.261447219","updatedAt":"2026-11-29T14:43:27.261447219","publishedAt":null,"archivedAt":null}

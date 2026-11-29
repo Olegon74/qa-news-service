@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News 9f2c524c Cabbages and Kings","previewText":"Preview f14e577c: Consequatur a temporibus consequuntur fuga tempora saepe quasi aliquid laboriosam incidunt ut.","fullText":"Full text 8639c7a5. Molestias rerum quo non eum sequi dolore et. Rerum assumenda labore voluptatibus saepe aut dignissimos. Tempore rerum quas. Ea maiores nisi perferendis molestias quisquam et eum.","author":"QA Author 4e3bd4f5"}
