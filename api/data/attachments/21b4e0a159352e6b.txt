@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News 450053cf Taming a Sea Horse","previewText":"Preview 516e6889: Eaque et ratione sint nam at aliquid ullam et omnis quidem.","fullText":"Full text 111c6817. Sit qui cumque hic officia sed. Quia quibusdam similique numquam. Quia labore et et optio consequatur illo vitae. Recusandae nam labore.","author":"QA Author 77ba31bb"}

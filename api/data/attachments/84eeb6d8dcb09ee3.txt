@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News a0965adc A Many-Splendoured Thing","previewText":"Preview 08415136: Mollitia qui neque officiis qui veniam in id.","fullText":"Full text c04db616. Minus enim possimus sit ea vero illum dignissimos. Consequatur quas laudantium et placeat natus. Explicabo inventore vel consequatur adipisci. Eaque quam culpa.","author":"QA Author 120de377"}

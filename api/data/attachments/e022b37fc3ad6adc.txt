@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News 48931c65 A Time to Kill","previewText":"Preview 7416f647: Quia facilis possimus sed qui tenetur enim vel fugit laborum voluptas.","fullText":"Full text 27002514. Omnis dicta delectus facilis libero adipisci. Enim qui ab omnis non hic provident. Suscipit velit fugiat temporibus.","author":"QA Author d3e94c88"}

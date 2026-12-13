@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"","previewText":"Preview b4bec172: At aut autem molestias expedita itaque qui quas.","fullText":"Full text 22cd0227. Et rem id aut rem. Qui modi magni. Sit id voluptas sit excepturi error. Maiores harum voluptatum. Maiores enim maiores.","author":"QA Author 1524fd9d"}

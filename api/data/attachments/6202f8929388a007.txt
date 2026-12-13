@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News 7011db2f That Good Night","previewText":"Preview 39a22ad7: Vero delectus ut eum fugiat quam ratione repellendus quis.","fullText":"Full text 158ca5fb. Numquam minima sed voluptas. Deleniti nostrum harum excepturi. Sapiente et qui. Ullam harum adipisci et excepturi.","author":""}

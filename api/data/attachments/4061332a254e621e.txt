@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA","previewText":"Preview c741badb: Impedit aut enim sed vero dolor voluptas fugiat asperiores.","fullText":"Full text ed02f266. Recusandae id pariatur saepe qui ut reiciendis voluptas. Cupiditate autem tenetur ex quisquam aut quia et. Corporis ipsam error.","author":"QA Author 2a092c5e"}

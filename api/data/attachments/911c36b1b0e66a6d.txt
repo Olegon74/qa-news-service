@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News bc040b25 The Proper Study","previewText":"Preview d13e1c3c: Adipisci eveniet cum laboriosam distinctio minus doloremque ut exercitationem aut non inventore.","fullText":"Full text e4355e03. Et consequatur maxime id dolorum aut. Rerum dolor eum ab sint corporis facere qui. Soluta reprehenderit sit. Quis id iusto libero maxime doloribus reiciendis magni.","author":"QA Author b0880760"}

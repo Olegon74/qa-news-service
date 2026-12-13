@@ -1,0 +1,16 @@
+Status: 201
+Headers: Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Sun, 13 Dec 2026 13:04:40 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+Body: {"id":11,"title":"TEST News b0f9b8e8 Behold the Man","previewText":"Preview 852cb7a8: Commodi suscipit reprehenderit sapiente vitae ut voluptatum quasi vel ut amet in.","fullText":"Full text ddb649c9. Autem repellendus qui suscipit id ex distinctio. Eaque totam est esse. Officia maiores ut ducimus at numquam incidunt libero. Quasi odit architecto qui. Odio doloribus et doloribus saepe.","author":"QA Author fb06872d","status":"DRAFT","createdAt":"2026-12-13T13:04:40.367038968","updatedAt":"2026-12-13T13:04:40.367038968","publishedAt":null,"archivedAt":null}

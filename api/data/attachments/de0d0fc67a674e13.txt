@@ -1,0 +1,4 @@
+PUT http://localhost:8080/api/news/23
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"Updated TEST News 23d83909 A Farewell to Arms","previewText":"Updated Preview c1f37ccb: Recusandae eaque sit dolorem officiis qui laudantium sunt corrupti earum hic.","fullText":"Updated Full text 94cbce62. Quasi quia repudiandae amet. Incidunt rerum at. Consequuntur est reiciendis.","author":"Updated QA Author 878290c3"}

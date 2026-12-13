@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News cfdf3c7e Ring of Bright Water","previewText":"Preview ffbd88b4: Nam error aspernatur commodi quo quis tenetur qui.","fullText":"Full text 06edf822. Omnis non tempore sed in. Voluptate at aut voluptas et maiores. Laudantium quasi possimus ea. Facilis aliquam illum tempore laudantium quia architecto. Officia et quas non.","author":"QA Author 52a1d814"}

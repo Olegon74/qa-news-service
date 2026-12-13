@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News fdae54a3 Of Mice and Men","previewText":"Preview 95bf64a5: Quisquam asperiores delectus ipsa doloribus voluptatem amet totam sed.","fullText":"Full text 6038ba76. Sequi incidunt dignissimos. Quo asperiores expedita eos illo nesciunt porro quia. Quod omnis quae.","author":"QA Author 8880dcf0"}

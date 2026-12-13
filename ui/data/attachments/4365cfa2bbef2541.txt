@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News 57816762 Tirra Lirra by the River","previewText":"Preview f4ac4a01: Voluptates quo iusto iste ea quas ullam ab.","fullText":"Full text 75c757b3. Deserunt ut tenetur laborum. Quaerat qui officia praesentium ipsum earum ut. Fuga voluptas dolores aut enim.","author":"QA Author 7d68a713"}

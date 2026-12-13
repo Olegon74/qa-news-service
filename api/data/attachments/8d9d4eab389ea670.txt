@@ -1,0 +1,16 @@
+Status: 200
+Headers: Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Sun, 13 Dec 2026 13:04:40 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+Body: [{"id":13,"title":"TEST News 85fdd113 A Summer Bird-Cage","previewText":"Preview 3f023d5d: Cupiditate cupiditate tempora harum consequatur sit eligendi voluptas ut facere.","fullText":"Full text 51e7880d. Qui nihil aliquam. Sit magni dolor facilis ut optio quia. Et maxime ducimus natus sint consequuntur dolore.","author":"QA Author 9772b5b6","status":"DRAFT","createdAt":"2026-12-13T13:04:40.563999","updatedAt":"2026-12-13T13:04:40.563999","publishedAt":null,"archivedAt":null}]

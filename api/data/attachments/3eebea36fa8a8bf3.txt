@@ -1,0 +1,16 @@
+Status: 200
+Headers: Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Sun, 13 Dec 2026 13:04:40 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+Body: {"id":14,"title":"TEST News 2bb71a29 Such, Such Were the Joys","previewText":"Preview 34952084: Velit cupiditate natus voluptatem aut magni id sunt ut consequuntur impedit enim.","fullText":"Full text 8da6c571. Doloremque animi reprehenderit praesentium voluptate. Similique quod aspernatur non dicta. Deleniti esse dolorem sed. Omnis consequatur expedita iure assumenda. Dicta harum porro sed quisquam ea qui sed.","author":"QA Author 114a36d1","status":"PUBLISHED","createdAt":"2026-12-13T13:04:40.681664","updatedAt":"2026-12-13T13:04:40.681664","publishedAt":"2026-12-13T13:04:40.702589","archivedAt":null}

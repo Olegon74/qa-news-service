@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News 8429e3c9 Dance Dance Dance","previewText":"Preview 1acdabd3: Iusto sunt assumenda deserunt in consequatur rem quia ad.","fullText":"Full text d1ce6d9b. Iure nobis temporibus sequi. Veniam enim reiciendis deleniti. Eveniet ducimus sit ducimus quod id et a. Sequi accusantium aliquid nisi porro laborum vero rerum. Non porro distinctio reiciendis non.","author":"QA Author 00377204"}

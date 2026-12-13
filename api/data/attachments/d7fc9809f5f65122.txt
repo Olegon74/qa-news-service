@@ -1,0 +1,16 @@
+Status: 201
+Headers: Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Sun, 13 Dec 2026 13:04:40 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+Body: {"id":17,"title":"TEST News f5f47478 Tiger! Tiger!","previewText":"Preview 2c1a79fa: Saepe a eos nisi nesciunt eum magni perferendis sed totam.","fullText":"Full text 0f8aeadb. Est qui neque perspiciatis sed itaque quisquam hic. Expedita ut et neque qui ipsam. Dolores ullam quia. Aliquid sapiente ut excepturi voluptas non impedit.","author":"QA Author f852211d","status":"DRAFT","createdAt":"2026-12-13T13:04:40.897075513","updatedAt":"2026-12-13T13:04:40.897075513","publishedAt":null,"archivedAt":null}

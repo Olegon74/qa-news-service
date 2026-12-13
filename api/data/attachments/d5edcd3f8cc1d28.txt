@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News 62a79410 Blithe Spirit","previewText":"Preview 2a2d8023: Quos magnam deserunt dolores quia eum placeat omnis aut qui.","fullText":"Full text cd4f7df1. Quaerat ut voluptatem ut. Esse excepturi animi aut nulla enim. Et aut qui nostrum. Molestias libero sunt et numquam maxime. A qui at omnis non.","author":"QA Author 3122dbd2"}

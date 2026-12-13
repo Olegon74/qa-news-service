@@ -1,0 +1,16 @@
+Status: 201
+Headers: Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Sun, 13 Dec 2026 13:05:02 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+Body: {"id":2,"title":"TEST News 78b4e74e The Needle's Eye","previewText":"Preview 5af729af: Rerum aut sunt eos maiores cumque ab eaque.","fullText":"Full text fd2ea3e1. Enim quis voluptas vero vel aperiam. Ut dolor beatae illum. Vitae ea porro. Vel ut exercitationem molestias aliquam voluptatum.","author":"QA Author d012e0ec","status":"DRAFT","createdAt":"2026-12-13T13:05:02.900739309","updatedAt":"2026-12-13T13:05:02.900739309","publishedAt":null,"archivedAt":null}

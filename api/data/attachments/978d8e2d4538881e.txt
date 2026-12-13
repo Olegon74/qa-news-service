@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News 88a6ddac The Monkey's Raincoat","previewText":"Preview ec149d2e: Veniam corrupti dolorum praesentium molestiae dolore occaecati quae consectetur rerum dolor.","fullText":"Full text a1bf58c5. Distinctio eaque aut. Earum at et suscipit. Assumenda quaerat tempore odio est.","author":"QA Author c366b0a6"}

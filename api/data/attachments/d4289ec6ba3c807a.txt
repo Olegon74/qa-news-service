@@ -1,0 +1,4 @@
+PUT http://localhost:8080/api/news/21
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"Updated TEST News 207dff62 To Sail Beyond the Sunset","previewText":"Updated Preview 073a2459: Quia voluptatem rerum voluptas illo facere sequi corrupti.","fullText":"Updated Full text cc194020. Ex eligendi distinctio. Ratione qui qui ratione non. Animi et aut. Distinctio laudantium autem ex optio sint in.","author":"Updated QA Author 216184b1"}

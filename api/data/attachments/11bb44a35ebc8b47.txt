@@ -1,0 +1,16 @@
+Status: 200
+Headers: Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Sun, 13 Dec 2026 13:04:37 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+Body: {"id":2,"title":"TEST News 62a79410 Blithe Spirit","previewText":"Preview 2a2d8023: Quos magnam deserunt dolores quia eum placeat omnis aut qui.","fullText":"Full text cd4f7df1. Quaerat ut voluptatem ut. Esse excepturi animi aut nulla enim. Et aut qui nostrum. Molestias libero sunt et numquam maxime. A qui at omnis non.","author":"QA Author 3122dbd2","status":"PUBLISHED","createdAt":"2026-12-13T13:04:37.888571","updatedAt":"2026-12-13T13:04:37.888571","publishedAt":"2026-12-13T13:04:37.917994","archivedAt":null}

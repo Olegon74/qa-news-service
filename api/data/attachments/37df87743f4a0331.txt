@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News 28578ced Paths of Glory","previewText":"Preview 433aaf7a: Beatae ipsam sit facere est corporis dicta at minima.","fullText":"Full text 8140072d. Sit sunt culpa nostrum nulla est magnam. Facere fugit voluptates delectus ipsam similique. Expedita facilis quis ex amet inventore dolorem. Magnam inventore perspiciatis porro. Harum quia at occaecati ex molestiae a recusandae.","author":"QA Author 6da1c3cf"}

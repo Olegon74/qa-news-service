@@ -1,0 +1,4 @@
+PUT http://localhost:8080/api/news/22
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"Updated TEST News b6474ecc Things Fall Apart","previewText":"Updated Preview 1c4e328c: Architecto sit commodi amet et veritatis optio reprehenderit quidem.","fullText":"Updated Full text 30cfa94a. Eligendi est esse nobis commodi ea dolorem sit. Quis modi repellendus rerum dolor rem reprehenderit in. Omnis quod sed ratione.","author":"Updated QA Author 410d2750"}

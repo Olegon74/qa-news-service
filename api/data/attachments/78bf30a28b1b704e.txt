@@ -1,0 +1,16 @@
+Status: 201
+Headers: Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Sun, 13 Dec 2026 13:04:39 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+Body: {"id":7,"title":"TEST News 88a6ddac The Monkey's Raincoat","previewText":"Preview ec149d2e: Veniam corrupti dolorum praesentium molestiae dolore occaecati quae consectetur rerum dolor.","fullText":"Full text a1bf58c5. Distinctio eaque aut. Earum at et suscipit. Assumenda quaerat tempore odio est.","author":"QA Author c366b0a6","status":"DRAFT","createdAt":"2026-12-13T13:04:39.847288427","updatedAt":"2026-12-13T13:04:39.847288427","publishedAt":null,"archivedAt":null}

@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News 4e27ea23 The Skull Beneath the Skin","previewText":"Preview 10386489: Nulla nam et adipisci ipsa voluptate repudiandae eius eius voluptatibus maxime.","fullText":"Full text ae32ae44. Ullam quia in id. Deserunt iure accusamus non odio qui rerum. Id hic nostrum maxime. Ratione ut expedita ea tempora nostrum rerum. Odit eos nihil minus est dicta eum nulla.","author":"QA Author 476156c7"}

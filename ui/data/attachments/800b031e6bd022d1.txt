@@ -1,0 +1,16 @@
+Status: 201
+Headers: Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Sun, 13 Dec 2026 13:05:14 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+Body: {"id":8,"title":"TEST News 7413c801 For a Breath I Tarry","previewText":"Preview fb9adf9a: Eum adipisci inventore voluptatem recusandae ipsam ipsum ipsa excepturi aut qui eum.","fullText":"Full text 2ff9e43a. Optio saepe expedita molestias illum dolorem. Tempora similique sit et mollitia doloribus omnis. Voluptas voluptas quis in itaque. Quia facilis velit architecto sit vel ipsum. Debitis sit culpa nihil reprehenderit.","author":"QA Author 60419128","status":"DRAFT","createdAt":"2026-12-13T13:05:14.21362619","updatedAt":"2026-12-13T13:05:14.21362619","publishedAt":null,"archivedAt":null}

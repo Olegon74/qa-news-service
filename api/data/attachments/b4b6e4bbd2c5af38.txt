@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News 2bb71a29 Such, Such Were the Joys","previewText":"Preview 34952084: Velit cupiditate natus voluptatem aut magni id sunt ut consequuntur impedit enim.","fullText":"Full text 8da6c571. Doloremque animi reprehenderit praesentium voluptate. Similique quod aspernatur non dicta. Deleniti esse dolorem sed. Omnis consequatur expedita iure assumenda. Dicta harum porro sed quisquam ea qui sed.","author":"QA Author 114a36d1"}

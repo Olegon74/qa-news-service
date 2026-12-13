@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News 485497d3 An Instant In The Wind","previewText":"Preview 34a932aa: Dignissimos assumenda suscipit consequatur in quia rerum quis.","fullText":"Full text e5bcef2b. Quia voluptate velit delectus porro autem quas et. Dolor accusamus tenetur explicabo. Culpa eius nemo sit. Sunt sint eum voluptas cupiditate rerum.","author":"QA Author 11badddd"}

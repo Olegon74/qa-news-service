@@ -1,0 +1,16 @@
+Status: 201
+Headers: Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Sun, 13 Dec 2026 13:04:41 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+Body: {"id":21,"title":"TEST News 26fe0fc8 A Many-Splendoured Thing","previewText":"Preview bedc6165: Aliquam iusto soluta quidem quos magni libero aut vel.","fullText":"Full text 698a7d55. Eaque sed exercitationem perspiciatis eos qui. Dolor dolorum vero. Ea harum sunt modi occaecati at.","author":"QA Author 6bb8d603","status":"DRAFT","createdAt":"2026-12-13T13:04:41.232419737","updatedAt":"2026-12-13T13:04:41.232419737","publishedAt":null,"archivedAt":null}

@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News 85fdd113 A Summer Bird-Cage","previewText":"Preview 3f023d5d: Cupiditate cupiditate tempora harum consequatur sit eligendi voluptas ut facere.","fullText":"Full text 51e7880d. Qui nihil aliquam. Sit magni dolor facilis ut optio quia. Et maxime ducimus natus sint consequuntur dolore.","author":"QA Author 9772b5b6"}

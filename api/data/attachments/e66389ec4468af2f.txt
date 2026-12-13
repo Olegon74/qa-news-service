@@ -1,0 +1,16 @@
+Status: 200
+Headers: Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Sun, 13 Dec 2026 13:04:40 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+Body: [{"id":15,"title":"TEST News 033495ee All the King's Men","previewText":"Preview c8d70098: Ratione exercitationem praesentium sunt soluta incidunt eum modi quisquam eos voluptates quibusdam id.","fullText":"Full text f5fe70e1. Iste ducimus autem repellendus nemo ullam. Possimus pariatur repellendus veritatis. Blanditiis quia ut quaerat consequatur aliquam.","author":"QA Author 874f246c","status":"PUBLISHED","createdAt":"2026-12-13T13:04:40.7785","updatedAt":"2026-12-13T13:04:40.798269","publishedAt":"2026-12-13T13:04:40.797841","archivedAt":null}]

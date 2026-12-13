@@ -1,0 +1,16 @@
+Status: 200
+Headers: Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Sun, 13 Dec 2026 13:04:40 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+Body: {"id":8,"title":"TEST News b8fd8d1a Alone on a Wide, Wide Sea","previewText":"Preview 1ac7a54f: Sint beatae ab beatae suscipit nam est non optio voluptatem vel occaecati blanditiis.","fullText":"Full text 4a0b3cdd. Laudantium deleniti impedit officiis aperiam. Modi mollitia tempora itaque eligendi. Rerum rem et illum est ex. Occaecati sint et necessitatibus dolor autem ipsum. Delectus vitae corporis et adipisci.","author":"QA Author 50363060","status":"ARCHIVED","createdAt":"2026-12-13T13:04:39.933459","updatedAt":"2026-12-13T13:04:39.974816","publishedAt":"2026-12-13T13:04:39.974287","archivedAt":"2026-12-13T13:04:40.008026"}

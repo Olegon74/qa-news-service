@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News 9b264788 Fair Stood the Wind for France","previewText":"","fullText":"Full text 67af9c21. Atque quo fugiat neque repellendus minus. Odio qui voluptas. Veritatis doloribus vero in dicta. Nulla veritatis magni qui consectetur.","author":"QA Author a89aef82"}

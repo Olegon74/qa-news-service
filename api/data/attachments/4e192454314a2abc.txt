@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News ed316520 The Golden Bowl","previewText":"Preview 2675a86d: Ea aspernatur quasi nesciunt ea optio porro dolores nihil error veritatis quia quia.","fullText":"Full text 1729fa43. Rerum amet iure consequuntur ratione explicabo dolorem tenetur. Illo error architecto occaecati officiis sequi nostrum. Aut ipsa ut perferendis enim et eos. Ea consequatur amet facilis ab ab. Quaerat voluptas est minima nam.","author":"QA Author 1f6dadbf"}

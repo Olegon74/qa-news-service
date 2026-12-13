@@ -1,0 +1,16 @@
+Status: 200
+Headers: Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Sun, 13 Dec 2026 13:05:11 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+Body: [{"id":3,"title":"TEST News 22aaa37e Look to Windward","previewText":"Preview 7375b53f: Nihil quia placeat sequi quia occaecati voluptas quo.","fullText":"Full text b6c2ff2a. Eius accusantium vel ipsum corporis. Quos voluptate accusantium quaerat iure doloremque. Accusamus nihil iure eos sit fugiat aut non.","author":"QA Author c2c904ba","status":"ARCHIVED","createdAt":"2026-12-13T13:05:08.222745","updatedAt":"2026-12-13T13:05:08.401016","publishedAt":"2026-12-13T13:05:08.32341","archivedAt":"2026-12-13T13:05:08.400602"},{"id":4,"title":"TEST News fdae54a3 Of Mice and Men","previewText":"Preview 95bf64a5: Quisquam asperiores delectus ipsa doloribus voluptatem amet totam sed.","fullText":"Full text 6038ba76. Sequi incidunt dignissimos. Quo asperiores expedita eos illo nesciunt porro quia. Quod omnis quae.","author":"QA Author 8880dcf0","status":"DRAFT","createdAt":"2026-12-13T13:05:09.163732","updatedAt":"2026-12-13T13:05:09.163732","publishedAt":null,"archivedAt":null},{"id":5,"title":"TEST News 01e8bf1d Let Us Now Praise Famous Men","previewText":"Preview 483e9ef5: Odit minus veniam sed est velit et dolorum voluptatum nesciunt est porro.","fullText":"Full text 1a80d4e9. Numquam animi non optio voluptatem. Et qui sint dolorem. Itaque amet autem.","author":"QA Author 158f29d3","status":"DRAFT","createdAt":"2026-12-13T13:05:11.206209","updatedAt":"2026-12-13T13:05:11.206209","publishedAt":null,"archivedAt":null}]

@@ -1,0 +1,16 @@
+Status: 201
+Headers: Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Sun, 13 Dec 2026 13:04:40 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+Body: {"id":9,"title":"TEST News ed316520 The Golden Bowl","previewText":"Preview 2675a86d: Ea aspernatur quasi nesciunt ea optio porro dolores nihil error veritatis quia quia.","fullText":"Full text 1729fa43. Rerum amet iure consequuntur ratione explicabo dolorem tenetur. Illo error architecto occaecati officiis sequi nostrum. Aut ipsa ut perferendis enim et eos. Ea consequatur amet facilis ab ab. Quaerat voluptas est minima nam.","author":"QA Author 1f6dadbf","status":"DRAFT","createdAt":"2026-12-13T13:04:40.138369242","updatedAt":"2026-12-13T13:04:40.138369242","publishedAt":null,"archivedAt":null}

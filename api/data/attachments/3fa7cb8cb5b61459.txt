@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News 26fe0fc8 A Many-Splendoured Thing","previewText":"Preview bedc6165: Aliquam iusto soluta quidem quos magni libero aut vel.","fullText":"Full text 698a7d55. Eaque sed exercitationem perspiciatis eos qui. Dolor dolorum vero. Ea harum sunt modi occaecati at.","author":"QA Author 6bb8d603"}

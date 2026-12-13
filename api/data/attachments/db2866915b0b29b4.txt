@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News ba9280a1 Taming a Sea Horse","previewText":"Preview 417b7623: Tenetur facilis harum mollitia quam omnis dolores odit maxime.","fullText":"Full text bfad8687. Enim tempore expedita dolorem eius non. Animi et ratione in dolor non. Consequatur nihil distinctio ea. Distinctio nisi qui perferendis nisi blanditiis.","author":"QA Author f2617cb9"}

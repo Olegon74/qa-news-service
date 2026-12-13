@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News 22aaa37e Look to Windward","previewText":"Preview 7375b53f: Nihil quia placeat sequi quia occaecati voluptas quo.","fullText":"Full text b6c2ff2a. Eius accusantium vel ipsum corporis. Quos voluptate accusantium quaerat iure doloremque. Accusamus nihil iure eos sit fugiat aut non.","author":"QA Author c2c904ba"}

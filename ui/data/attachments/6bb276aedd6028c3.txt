@@ -1,0 +1,16 @@
+Status: 200
+Headers: Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Sun, 13 Dec 2026 13:05:13 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+Body: {"id":7,"title":"TEST News 57816762 Tirra Lirra by the River","previewText":"Preview f4ac4a01: Voluptates quo iusto iste ea quas ullam ab.","fullText":"Full text 75c757b3. Deserunt ut tenetur laborum. Quaerat qui officia praesentium ipsum earum ut. Fuga voluptas dolores aut enim.","author":"QA Author 7d68a713","status":"PUBLISHED","createdAt":"2026-12-13T13:05:13.73639","updatedAt":"2026-12-13T13:05:13.73639","publishedAt":"2026-12-13T13:05:13.824394","archivedAt":null}

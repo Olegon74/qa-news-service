@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News 7a8976ae After Many a Summer Dies the Swan","previewText":"Preview 8432bf92: Eaque voluptatem et placeat magni esse rerum eos nostrum provident.","fullText":"","author":"QA Author 534033e3"}

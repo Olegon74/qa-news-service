@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News 1ddf3bfa That Good Night","previewText":"Preview 29fdab01: Labore quia deleniti quis veritatis eos ut quis et in et aut totam.","fullText":"Full text e456a259. Qui labore debitis sunt. Est ullam fugit aut dignissimos illo eaque. Dolore doloribus expedita rem autem rerum veritatis sunt.","author":"QA Author 19f8ca00"}

@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News b0f9b8e8 Behold the Man","previewText":"Preview 852cb7a8: Commodi suscipit reprehenderit sapiente vitae ut voluptatum quasi vel ut amet in.","fullText":"Full text ddb649c9. Autem repellendus qui suscipit id ex distinctio. Eaque totam est esse. Officia maiores ut ducimus at numquam incidunt libero. Quasi odit architecto qui. Odio doloribus et doloribus saepe.","author":"QA Author fb06872d"}

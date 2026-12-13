@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News f7a8b0f6 The Golden Apples of the Sun","previewText":"Preview 3deccd72: Ullam minima recusandae ea veniam consequatur molestiae ducimus consequatur impedit rerum.","fullText":"Full text b45fd2e7. Asperiores omnis ut neque recusandae consequatur. Ad quis dolores est. Qui perferendis nemo molestiae voluptatibus qui omnis iste. Et blanditiis perferendis odio ut provident ut iure.","author":"AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"}

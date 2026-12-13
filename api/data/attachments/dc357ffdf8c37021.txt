@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News b8fd8d1a Alone on a Wide, Wide Sea","previewText":"Preview 1ac7a54f: Sint beatae ab beatae suscipit nam est non optio voluptatem vel occaecati blanditiis.","fullText":"Full text 4a0b3cdd. Laudantium deleniti impedit officiis aperiam. Modi mollitia tempora itaque eligendi. Rerum rem et illum est ex. Occaecati sint et necessitatibus dolor autem ipsum. Delectus vitae corporis et adipisci.","author":"QA Author 50363060"}

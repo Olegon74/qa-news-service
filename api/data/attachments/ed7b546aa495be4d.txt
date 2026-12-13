@@ -1,0 +1,4 @@
+POST http://localhost:8080/api/news
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"TEST News 283841de Gone with the Wind","previewText":"Preview 70b4aa44: Quia beatae tempore quae et repudiandae ducimus quo.","fullText":"Full text 69364272. Repudiandae rem quia. Et natus mollitia. Voluptatem aut rerum illum magni. Officiis necessitatibus voluptatum asperiores omnis odit expedita mollitia. Aspernatur itaque fuga nihil autem dicta ut non.","author":"QA Author e0ae989c"}

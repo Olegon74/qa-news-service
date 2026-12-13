@@ -1,0 +1,16 @@
+Status: 201
+Headers: Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Sun, 13 Dec 2026 13:04:41 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+Body: {"id":19,"title":"TEST News 85339c00 If Not Now, When?","previewText":"Preview 77fc0f36: Quo repellendus repudiandae odio occaecati perferendis aliquid unde aspernatur consequatur eos nobis.","fullText":"Full text 766404ce. Dolores sit possimus quas vel ad dolore. Assumenda enim excepturi temporibus. Nihil itaque et.","author":"QA Author 61535579","status":"DRAFT","createdAt":"2026-12-13T13:04:41.063487783","updatedAt":"2026-12-13T13:04:41.063487783","publishedAt":null,"archivedAt":null}

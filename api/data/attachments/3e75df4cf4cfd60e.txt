@@ -1,0 +1,16 @@
+Status: 200
+Headers: Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Sun, 13 Dec 2026 13:04:41 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+Body: {"id":20,"title":"Updated TEST News ec7b660f Terrible Swift Sword","previewText":"Updated Preview 6f1c1c1f: Officia quod fugiat deleniti vel consequatur mollitia est cumque.","fullText":"Updated Full text 20fdfff7. Odio similique maiores beatae officiis. Ut dolor repudiandae. Cupiditate magni corrupti tenetur nihil.","author":"Updated QA Author 71908caf","status":"PUBLISHED","createdAt":"2026-12-13T13:04:41.140158","updatedAt":"2026-12-13T13:04:41.190703","publishedAt":"2026-12-13T13:04:41.160845","archivedAt":null}

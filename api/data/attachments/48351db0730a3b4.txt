@@ -1,0 +1,16 @@
+Status: 201
+Headers: Vary=Origin
+Vary=Access-Control-Request-Method
+Vary=Access-Control-Request-Headers
+X-Content-Type-Options=nosniff
+X-XSS-Protection=0
+Cache-Control=no-cache, no-store, max-age=0, must-revalidate
+Pragma=no-cache
+Expires=0
+X-Frame-Options=DENY
+Content-Type=application/json
+Transfer-Encoding=chunked
+Date=Sun, 13 Dec 2026 13:04:39 GMT
+Keep-Alive=timeout=60
+Connection=keep-alive
+Body: {"id":6,"title":"TEST News 450053cf Taming a Sea Horse","previewText":"Preview 516e6889: Eaque et ratione sint nam at aliquid ullam et omnis quidem.","fullText":"Full text 111c6817. Sit qui cumque hic officia sed. Quia quibusdam similique numquam. Quia labore et et optio consequatur illo vitae. Recusandae nam labore.","author":"QA Author 77ba31bb","status":"DRAFT","createdAt":"2026-12-13T13:04:39.505468825","updatedAt":"2026-12-13T13:04:39.505468825","publishedAt":null,"archivedAt":null}

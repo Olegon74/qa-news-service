@@ -1,0 +1,4 @@
+PUT http://localhost:8080/api/news/20
+Headers: Accept=*/*
+Content-Type=application/json
+Body: {"title":"Updated TEST News ec7b660f Terrible Swift Sword","previewText":"Updated Preview 6f1c1c1f: Officia quod fugiat deleniti vel consequatur mollitia est cumque.","fullText":"Updated Full text 20fdfff7. Odio similique maiores beatae officiis. Ut dolor repudiandae. Cupiditate magni corrupti tenetur nihil.","author":"Updated QA Author 71908caf"}
