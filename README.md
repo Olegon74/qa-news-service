@@ -343,6 +343,96 @@ docker compose down
 docker compose down -v
 ```
 
+## Monitoring — Prometheus & Grafana
+
+- [Разбор реализации по файлам и классам](docs/monitoring/implementation.md)
+- [Руководство по запуску и использованию Prometheus и Grafana](docs/monitoring/usage.md)
+
+Мониторинг показывает состояние backend во время API-запросов и автотестов. Prometheus собирает метрики каждые 10 секунд, Grafana автоматически загружает источник данных и дашборд.
+
+```mermaid
+flowchart LR
+    Client["REST API / frontend / автотесты"] --> API["backend:8080"]
+    API --> DB["PostgreSQL / HikariCP"]
+    API --> Kafka["Kafka Producer"]
+    API --> Actuator["backend:8082/actuator/prometheus"]
+    Prometheus["Prometheus"] -->|scrape| Actuator
+    Grafana["Grafana"] -->|PromQL| Prometheus
+```
+
+### Запуск в Docker Desktop
+
+В корне репозитория создай `.env` по примеру [.env.example](.env.example). Если файл уже есть, добавь в него значения. Укажи собственный непустой `GRAFANA_ADMIN_PASSWORD`. Значение `SPRING_PROFILES_ACTIVE=monitoring` включает management-порт backend, а `FRONTEND_PORT=3001` освобождает порт 3000 для Grafana. Compose включает контейнеры мониторинга через свой профиль, а Spring отдельно читает профиль из `.env`.
+
+```bash
+docker compose config --profiles
+docker compose --profile monitoring up -d --build
+docker compose --profile monitoring up -d
+docker compose --profile monitoring ps
+docker compose --profile monitoring logs -f prometheus grafana
+```
+
+При первом запуске собери backend с новыми зависимостями через `--build`. Для следующих запусков достаточно команды без этого флага.
+
+- [Grafana](http://127.0.0.1:3000) принимает логин `admin` и пароль из `.env` при создании базы Grafana. Существующий пароль хранится в её volume и меняется через настройки аккаунта.
+- [QA News Service — Application Monitoring](http://127.0.0.1:3000/d/qa-news-application/qa-news-service-application-monitoring) находится в папке `QA News Service`. Источник `Prometheus` подключается автоматически.
+- [Prometheus Targets](http://127.0.0.1:9090/targets) показывает `UP` для `qa-news-service` после запуска backend и первого scrape.
+- Frontend доступен на [localhost:3001](http://localhost:3001), backend API на [localhost:8080](http://localhost:8080). Для UI-тестов с браузером на хосте передай `-Dui.base_url=http://localhost:3001`. Для браузера Selenoid внутри `qa-news-network` собери frontend с `VITE_API_BASE_URL=/` и передай `-Dui.base_url=http://frontend`. При стандартном запуске без этих настроек frontend использует порт 3000.
+
+Actuator слушает отдельный порт 8082. Docker Compose оставляет его внутри сети `qa-news-network`. Через этот порт доступны `health` и `prometheus`. Бизнес-API использует прежние правила JWT. Для просмотра метрик из Docker:
+
+```bash
+docker compose --profile monitoring exec -T prometheus wget -qO- http://backend:8082/actuator/prometheus
+```
+
+Для запуска backend в IntelliJ IDEA останови контейнер `backend`, оставь `postgres`, `kafka`, `prometheus` и `grafana` запущенными и активируй Spring-профиль `monitoring` в Run Configuration. Замени target `backend:8082` на `host.docker.internal:8082` в [prometheus.yml](monitoring/prometheus/prometheus.yml) и перезапусти Prometheus через `docker compose --profile monitoring restart prometheus`. Actuator по умолчанию слушает `127.0.0.1`. Если Docker Desktop не достигает loopback хоста, укажи для `QA_NEWS_MANAGEMENT_ADDRESS` доступный из Docker адрес хоста и ограничь доступ к TCP 8082 в Windows Firewall локальным Docker-окружением. Для возврата к Compose восстанови target `backend:8082`.
+
+### Панели дашборда
+
+| Группа | Панель | Что показывает |
+| --- | --- | --- |
+| HTTP API | HTTP Requests / sec | Запросы к `/api/**` в секунду |
+| HTTP API | HTTP Response Time p95 | p95 времени ответа в миллисекундах по histogram buckets |
+| HTTP API | HTTP Error Rate | Доли 4xx и 5xx в процентах |
+| JVM | JVM Heap Usage | Используемая и выделенная JVM heap-память в байтах |
+| JVM | JVM GC | Паузы GC в секунду и их средняя длительность в миллисекундах |
+| JVM | CPU Usage | Доля CPU, используемая JVM-процессом |
+| JVM | JVM Threads | Живые потоки и потоки-демоны |
+| Database | PostgreSQL HikariCP | Активные и свободные соединения, потоки в ожидании |
+| Kafka | Kafka Producer | Отправленные записи, ошибки и повторные отправки по нативным счётчикам Kafka |
+| Business Metrics | News Business Metrics | Подтверждённые публикации и неуспешные попытки по причинам |
+
+HTTP-графикам нужны API-запросы и минимум два scrape в окне вычисления. При отсутствии запросов p95 и доли ошибок остаются пустыми. Средняя пауза GC появляется после сборки мусора. Kafka создаёт producer при первой отправке, поэтому его метрики появляются после первой публикации или архивации. Boot автоматически подключает нативные метрики producer, JVM, CPU, HTTP и HikariCP. [Spring Boot Actuator Metrics](https://docs.spring.io/spring-boot/3.3/reference/actuator/metrics.html)
+
+### События публикации
+
+- `news_published_total` увеличивается один раз после коммита перехода `DRAFT → PUBLISHED`. Параллельные изменения одной записи сериализуются блокировкой строки PostgreSQL. Повторный запрос получает 409.
+- `news_publication_failures_total{reason="…"}` учитывает `invalid_status` для запрещённого перехода, `not_found` для отсутствующей новости и `technical_error` для ошибки доступа к БД при чтении или неподтверждённого завершения транзакции после начала перехода. Отклонения на уровне JWT и ошибки доставки Kafka после коммита учитываются отдельно HTTP- и Kafka-метриками.
+
+Эти счётчики отражают события приложения. Один автотест может создать несколько таких событий или вообще их не вызвать. После перезапуска backend его счётчики начинают отсчёт заново, а Prometheus хранит предыдущие измерения.
+
+### Демонстрация
+
+Из корня репозитория в PowerShell:
+
+```powershell
+.\monitoring\scripts\generate-demo-traffic.ps1
+```
+
+Скрипт предложит ввести пароль администратора backend или прочитает его из `QA_NEWS_ADMIN_PASSWORD`. Он создаёт четыре временные новости, выполняет три успешные публикации, три повторных запроса с 409, одну попытку с 404 и 24 GET-запроса. Для очистки собственных записей скрипт архивирует опубликованные новости и удаляет их. Если очистка прервётся, запись можно найти по заголовку `Monitoring demo`. После выполнения подожди один-два scrape и открой дашборд.
+
+![Grafana Dashboard с реальными метриками после запуска демонстрации](docs/images/grafana-dashboard.png)
+
+Отдельные проверки JUnit используют PostgreSQL Testcontainers и Actuator. Их можно запустить через `mvn -f backend/pom.xml -Dtest=MonitoringMetricsTest test` с запущенным Docker. Grafana и Prometheus для них не требуются.
+
+### Остановка и хранение истории
+
+```bash
+docker compose --profile monitoring stop prometheus grafana
+```
+
+Prometheus хранит измерения 7 дней в `prometheus_data`. Grafana хранит настройки и учётную запись в `grafana_data`. Остановка, перезапуск и пересоздание контейнеров сохраняют эти данные. Удаление volumes уничтожает накопленную историю. Команда `docker compose --profile monitoring down -v` удаляет также `postgres_data`.
+
 ## Локальный запуск backend
 
 Сначала запустить PostgreSQL:
@@ -632,6 +722,14 @@ docker compose config
 .\scripts\run-ui-selenoid.ps1
 ```
 
+Если PowerShell открыт в папке `backend`, используйте `..\` в начале пути к скрипту:
+
+```powershell
+..\scripts\run-ui-selenoid.ps1 -Tag SMOKE
+```
+
+Для запуска полного набора уберите `-Tag SMOKE`.
+
 Браузер и одну из двух предыдущих версий можно выбрать параметрами:
 
 ```powershell
@@ -647,4 +745,4 @@ http://localhost:8081
 
 Ручной запуск в GitHub Actions находится в workflow `Manual UI tests in Selenoid`.
 Доступны браузеры `chrome`, `firefox`, `opera`, `edge`; версии `previous`, `before_previous`; разрешения `1920x1080`, `1366x768`, `1280x720`. Safari требует macOS и `safaridriver`.
-Подробности: [docs/selenoid-github-actions-guide.md](docs/selenoid-github-actions-guide.md).
+Подробности: [docs/selenoid-local-and-github-actions-guide.md](docs/selenoid-local-and-github-actions-guide.md).

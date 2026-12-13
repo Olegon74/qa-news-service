@@ -1,6 +1,6 @@
 # Запуск Kafka-тестов в GitHub Actions
 
-За запуск отвечает [workflow `kafka-integration-tests.yml`](../.github/workflows/kafka-integration-tests.yml). Он выполняет 14 интеграционных Kafka-тестов в отдельной job `kafka-integration-tests`.
+За запуск отвечает [workflow `kafka-integration-tests.yml`](../../.github/workflows/kafka-integration-tests.yml). Он выполняет 14 интеграционных Kafka-тестов в отдельной job `kafka-integration-tests`.
 
 ## Когда запускается
 
@@ -24,4 +24,4 @@
 
 Откройте нужный запуск во вкладке **Actions** и шаг **Run Kafka and PostgreSQL integration tests**: в его логе видно число выполненных тестов и причину ошибки. Подробные XML-отчёты и исходные результаты Allure находятся в скачанном артефакте.
 
-Ту же команду можно выполнить локально из корня репозитория при доступном Docker daemon. Подробности устройства тестов — в [руководстве по Kafka](kafka-integration-guide.md).
+Ту же команду можно выполнить локально из корня репозитория при доступном Docker daemon. Подробности устройства тестов — в [руководстве по Kafka](../kafka-integration-guide.md).
