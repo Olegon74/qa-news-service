@@ -42,6 +42,7 @@ public class SecurityConfig {
                                 writeError(response, request.getRequestURI(), HttpStatus.FORBIDDEN,
                                         "Forbidden", "Forbidden")))
                 .authorizeHttpRequests(auth -> auth
+                        .requestMatchers("/actuator", "/actuator/**").denyAll()
                         .requestMatchers(HttpMethod.POST, "/api/auth/login").permitAll()
                         .requestMatchers("/swagger-ui/**", "/v3/api-docs/**", "/swagger-ui.html").permitAll()
                         .requestMatchers(HttpMethod.GET, "/api/news/**").hasAnyRole("ADMIN", "VIEWER")

@@ -1,6 +1,14 @@
 server:
   port: 8080
 
+management:
+  endpoints:
+    enabled-by-default: false
+  prometheus:
+    metrics:
+      export:
+        enabled: false
+
 spring:
   application:
     name: qa-news-service

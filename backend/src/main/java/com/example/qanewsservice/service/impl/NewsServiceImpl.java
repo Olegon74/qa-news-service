@@ -10,6 +10,7 @@ import com.example.qanewsservice.kafka.dto.NewsEvent;
 import com.example.qanewsservice.mapper.NewsMapper;
 import com.example.qanewsservice.model.News;
 import com.example.qanewsservice.model.NewsStatus;
+import com.example.qanewsservice.monitoring.NewsPublicationMetrics;
 import com.example.qanewsservice.repository.NewsRepository;
 import com.example.qanewsservice.service.NewsService;
 import java.time.LocalDateTime;
@@ -21,6 +22,7 @@ import java.util.List;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 import org.springframework.context.ApplicationEventPublisher;
+import org.springframework.dao.DataAccessException;
 import org.springframework.transaction.annotation.Transactional;
 
 @Service
@@ -31,6 +33,7 @@ public class NewsServiceImpl implements NewsService {
     private final NewsMapper newsMapper;
     private final ApplicationEventPublisher eventPublisher;
     private final FileValidationClient fileValidationClient;
+    private final NewsPublicationMetrics publicationMetrics;
 
     @Override
     @Transactional
@@ -60,7 +63,7 @@ public class NewsServiceImpl implements NewsService {
     @Override
     @Transactional
     public NewsResponse updateNews(Long id, UpdateNewsRequest request) {
-        News news = findNews(id);
+        News news = findNewsForUpdate(id);
         if (news.getStatus() == NewsStatus.ARCHIVED) {
             throw new InvalidNewsStatusException("Archived news cannot be updated");
         }
@@ -75,11 +78,22 @@ public class NewsServiceImpl implements NewsService {
     @Override
     @Transactional
     public NewsResponse publishNews(Long id) {
-        News news = findNews(id);
+        News news;
+        try {
+            news = findNewsForUpdate(id);
+        } catch (NewsNotFoundException exception) {
+            publicationMetrics.notFound();
+            throw exception;
+        } catch (DataAccessException exception) {
+            publicationMetrics.technicalError();
+            throw exception;
+        }
         if (news.getStatus() != NewsStatus.DRAFT) {
+            publicationMetrics.invalidStatus();
             throw new InvalidNewsStatusException("Only draft news can be published");
         }
 
+        publicationMetrics.countIfPublicationDoesNotCommit();
         news.setStatus(NewsStatus.PUBLISHED);
         news.setPublishedAt(LocalDateTime.now(ZoneOffset.UTC).truncatedTo(ChronoUnit.MICROS));
         News saved = newsRepository.save(news);
@@ -92,7 +106,7 @@ public class NewsServiceImpl implements NewsService {
     @Override
     @Transactional
     public NewsResponse archiveNews(Long id) {
-        News news = findNews(id);
+        News news = findNewsForUpdate(id);
         if (news.getStatus() != NewsStatus.PUBLISHED) {
             throw new InvalidNewsStatusException("Only published news can be archived");
         }
@@ -109,7 +123,7 @@ public class NewsServiceImpl implements NewsService {
     @Override
     @Transactional
     public void deleteNews(Long id) {
-        News news = findNews(id);
+        News news = findNewsForUpdate(id);
         if (news.getStatus() == NewsStatus.PUBLISHED) {
             throw new InvalidNewsStatusException("Published news cannot be deleted");
         }
@@ -118,5 +132,9 @@ public class NewsServiceImpl implements NewsService {
 
     private News findNews(Long id) {
         return newsRepository.findById(id).orElseThrow(() -> new NewsNotFoundException(id));
+    }
+
+    private News findNewsForUpdate(Long id) {
+        return newsRepository.findByIdForUpdate(id).orElseThrow(() -> new NewsNotFoundException(id));
     }
 }
